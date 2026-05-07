@@ -1,0 +1,15 @@
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\entity\Resource.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\repository\UserRepository.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\dto\AuthResponse.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\config\SecurityConfig.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\repository\CourseRepository.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\entity\Role.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\service\AuthService.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\entity\Course.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\controller\AuthController.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\dto\RegisterRequest.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\entity\User.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\dto\LoginRequest.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\security\CustomUserDetailsService.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\repository\ResourceRepository.java
+C:\Users\Dell\Desktop\learning-management-system\backend\src\main\java\com\ikaansh\backend\BackendApplication.java
